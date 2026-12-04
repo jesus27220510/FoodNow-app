@@ -7,8 +7,27 @@
 .dev.vars.*
 !.dev.vars.example
 .aws/
+.ssh/
+.codex/
+.secrets/
+.npmrc
+.netrc
+credentials.json
+credentials.*.json
+service-account*.json
+id_rsa
+id_ed25519
 *.pem
 *.key
+*.p12
+*.pfx
+
+# Local databases and backups that may contain private data
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
 
 # Local dependencies and build output
 node_modules/
